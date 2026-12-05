@@ -1,0 +1,5 @@
+[project]
+name = "rewriting-collatz"
+version = "0.1.0"
+requires-python = "==3.11.*"
+dependencies = ["numpy==1.24.*"]

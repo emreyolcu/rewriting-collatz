@@ -33,9 +33,14 @@ The included rewriting systems are in a nonstandard format. In particular, they 
 ```
 
 ## Instructions
-*Requirements*: Python (v3.7+), NumPy (v1.19+), [CaDiCaL](https://github.com/arminbiere/cadical)
+*Requirements*: [uv](https://docs.astral.sh/uv/), Git, Make, and a C++ compiler. The scripts also use standard Linux command-line utilities, including `cat` and `shuf`.
 
-`./install-cadical.sh` downloads CaDiCaL, compiles it, and creates a symbolic link to the executable.
+Set up the virtual environment and install CaDiCaL at the revision used by this repository:
+```
+uv sync
+source .venv/bin/activate
+./install-cadical.sh
+```
 
 ### Example run of the prover
 ```
